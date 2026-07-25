@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find c:Usersshnapmaksym0pinchukresortspresentation -name *.js)"
+    ]
+  }
+}

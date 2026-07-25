@@ -1,0 +1,15 @@
+{
+  "name": "@applications/schedule",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./composition/createScheduleApplication": "./composition/createScheduleApplication.js",
+    "./infrastructure/firebase/FirestoreScheduleRepository": "./infrastructure/firebase/FirestoreScheduleRepository.js",
+    "./infrastructure/adapters/mapOrderDTOToScheduleEntries": "./infrastructure/adapters/mapOrderDTOToScheduleEntries.js",
+    "./SchedulePorts/IScheduleRepository": "./SchedulePorts/IScheduleRepository.js",
+    "./ScheduleQuery/buildCalendarProjection": "./ScheduleQuery/buildCalendarProjection.js",
+    "./ScheduleQuery/detectConflicts": "./ScheduleQuery/detectConflicts.js",
+    "./ScheduleSession": "./ScheduleSession/index.js"
+  }
+}

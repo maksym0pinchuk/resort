@@ -1,0 +1,10 @@
+{
+  "name": "@resort/restaurant",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./RestaurantProduct": "./RestaurantProduct/index.js",
+    "./RestaurantRoom": "./RestaurantRoom/index.js"
+  }
+}

@@ -1,0 +1,13 @@
+export const CONTEXT_SELECTED    = 'CONTEXT_SELECTED';
+export const DATE_CHANGED        = 'DATE_CHANGED';
+export const VIEW_CHANGED        = 'VIEW_CHANGED';
+
+export const ENTRIES_LOADED      = 'ENTRIES_LOADED';
+export const AVAILABILITY_LOADED = 'AVAILABILITY_LOADED';
+
+export const SLOT_SELECTED       = 'SLOT_SELECTED';
+export const DRAFT_UPDATED       = 'DRAFT_UPDATED';
+export const DRAFT_CLEARED       = 'DRAFT_CLEARED';
+
+export const PROJECTION_BUILT    = 'PROJECTION_BUILT';
+export const CONFLICTS_DETECTED  = 'CONFLICTS_DETECTED';

@@ -1,0 +1,9 @@
+{
+  "name": "@applications/booking",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./composition/createEventBookingApplication": "./composition/createEventBookingApplication.js"
+  }
+}
